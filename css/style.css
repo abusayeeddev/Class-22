@@ -1,0 +1,518 @@
+/* all comment css part start  */
+*{
+    padding: 0;
+    margin: 0;
+    outline: 0;
+    
+}
+
+a,a:hover{
+    text-decoration: none;
+}
+ul li{
+    list-style: none;
+}
+h1,h2,h3,h4,h5,h6,p{
+    line-height: 0.8;
+}
+
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+
+/* all comment css part end  */
+
+
+/* Header menu part start  */
+.headerMenu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    
+    
+}
+.logo picture img{
+    width: 100%;
+}
+
+.menu ul{
+    display: flex;
+    gap: 40px;
+}
+.menu ul li a{
+    font-size: 18px;
+    font-weight: 400;
+    color: #4D4D4D;
+    text-transform: capitalize;
+    transition: all linear .4s;
+    position: relative;
+}
+.menu ul li a:hover{
+    color: #4CAF4F;
+}
+.menu ul li a::before{
+    position:absolute;
+    content: " ";
+    width: 0%;
+    height: 3px;
+    background: #4CAF4F;
+    left: 0;
+    bottom: 0;   
+    transition: all linear .4s;
+
+}
+.menu ul li a:hover::before{
+    width: 100%;
+}
+
+.botton a{
+    font-size: 18px;
+    font-weight: 400;
+    color: #ffffff;
+    text-transform: capitalize;
+    padding: 10px 15px;
+    border-radius: 30px;
+    background: #4CAF4F;
+    display: inline-block;
+    border: 1px solid #4CAF4F;
+    transition: all linear .4s;
+
+}
+.botton a:hover{
+    background: none;
+    color: #4CAF4F;
+    border: 1px solid #4CAF4F;
+}
+
+/* Header menu part end  */
+
+
+/* Benner part start  ========== */
+.bennerpart{
+    background: #F5F7FA;
+}
+.benner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.bennerLeft{
+    width: 50%;
+    padding: 115px 0;
+}
+.bennerLeft h1{
+    font-size: 60px;
+    font-weight: 700;
+    color: #4D4D4D;
+    line-height: 60px;
+    padding-bottom: 20px;
+
+}
+.bennerLeft h1 span{
+    color: #4CAF4F;
+}
+
+.bennerLeft p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #4D4D4D;
+    padding-bottom: 30px;
+
+}
+.bennerBotton a{
+    font-size: 18px;
+    font-weight: 400;
+    padding: 10px 15px ;
+    background: #4CAF4F;
+    display: inline-block;
+    border-radius: 10px;
+    border: 1px solid #4CAF4F;
+    transition: all linear .4s;
+    color: #ffffff;
+    text-transform: capitalize;
+    
+}
+.bennerBotton a:hover{
+    background: none;
+    color: #4CAF4F;
+}
+
+.bennerRight{
+    width: 50%;
+     
+}
+.bennerRight picture{
+    justify-content: center;
+    display: flex;
+}
+.bennerRight picture img{
+    width:60%;
+    padding: 115px 0;
+    
+}
+/* Benner part end  ========== */
+
+
+
+/* clients part start ======= */
+.client{ 
+    padding: 80px 0;
+}
+
+.clientTop{
+    text-align: center;
+    width: 100%;
+    align-items: center;
+    
+}
+.clientTop h2{
+    font-size: 45px;
+    font-weight: 600;
+    color: #4D4D4D;
+    padding-bottom: 10px;
+}
+.clientTop p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #4D4D4D;
+    text-transform: capitalize;
+
+}
+
+.clientBottom{
+    padding-top: 30px;
+    display: flex;
+    gap: 150px;
+    justify-content: center;
+}
+.clientBottom picture img{
+    width: 100%;
+}
+/* clients part end ========== */
+
+
+/* community part start======= */
+    .communityTop{
+        text-align: center;
+        width: 100%;
+        align-items: center;
+        padding-bottom: 50px;
+    }
+    .communityTop h2{
+        font-size: 45px;
+        font-weight: 600;
+        color: #4D4D4D;
+        text-transform: capitalize;
+        padding: 0px 150px 30px;
+    }
+    
+    .commuityBottom{
+        display: flex;
+        justify-content: space-around;
+        gap: 0px;
+        align-items: center;
+        padding-bottom: 80px;
+        
+    }
+    .community-card{
+        width: 250px;
+        padding: 10px;
+        text-align: center;
+        box-shadow: 1.34px 0.67px 1.34px 0.64px rgba(64, 84, 104, 0.2);
+
+    }
+    .community-card picture img{
+        padding-top: 15px;
+        padding-bottom: 20px;
+    }
+    .community-card h3{
+        font-size: 22px;
+        font-weight: 400;
+        color: #4D4D4D;
+        text-transform: capitalize;
+        padding: 0 50px 20px;
+        line-height: 25px;
+    }
+
+    .community-card p {
+        font-size: 14px;
+        font-weight: 400;
+        color: #4D4D4D;
+        padding: 0 10px 30px;
+    }
+
+
+/* community part end======= */
+
+
+
+/* unlock part star======== */
+.unlock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+}
+.unlockLeft{
+    width: 50%;
+    display: flex ;
+    justify-content: center;
+}
+.unlockLeft picture img{
+    width: 300px;
+}
+
+
+.unlockRight{
+    width: 50%;
+}
+.unlockRight h2{
+    font-size: 45px;
+    font-weight: 600;
+    color: #4D4D4D;
+    text-transform: capitalize;
+    line-height: 40px; 
+    padding-bottom: 20px;
+}
+.unlockRight p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #4D4D4D;
+    padding-bottom: 20px;
+    line-height: 20px;
+}
+
+/* unlock part end========= */
+
+
+/* Helping countr part start  */
+.helpingpart{
+    background: #F5F7FA;
+}
+.helping{
+    display: flex;
+    padding: 80px 0;
+    
+}
+.helpingLeft{
+    width: 50%;
+    align-items: center;
+}
+.helpingLeft h2{
+    font-size: 35px;
+    font-weight: 600;
+    color: #4D4D4D;
+    text-transform: capitalize;
+    padding: 20px 0px 20px 0;
+    line-height: 35px;
+}
+
+.helpingLeft h2 span{
+    color: #4CAF4F;
+}
+
+.helpingLeft p{
+    color: #4D4D4D;
+    font-size: 16px;
+    font-weight: 400;
+
+}
+
+.helpingRight{
+    width: 50%;
+    align-items: center;
+    padding-top: 30px;
+}
+.countrDiv{
+    display: flex;
+    gap: 100px;
+    margin-bottom: 20px;
+}
+.countrCard{
+    display: flex;
+    gap: 20px;
+}
+.countrimg a img{
+    width: 30px;   
+}
+.countr h3{
+    font-size: 20px;
+    font-weight: 700;
+    color: #4D4D4D;
+    padding-bottom: 5px;
+}
+.countr p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #4D4D4D;
+}
+
+
+/* Helping countr part end  */
+
+
+
+.calender{
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+.calenderLeft {
+    width: 50%;
+    align-items: center;
+}
+
+.calenderLeft picture img{
+    width: 300px;
+    padding-left: 100px;
+}
+
+
+.calenderRight{
+    width: 50%;
+    align-items: center;
+}
+.calenderRight h2 {
+    padding: 30px 130px 20px 0;
+    font-size: 35px;
+    font-weight: 600;
+    color: #4D4D4D;
+    line-height: 40px;
+}
+
+.calenderRight p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #4D4D4D;
+    padding-bottom: 20px;
+    text-align: justify;
+    line-height: 15px;
+}
+
+/* Customer part start ====== */
+.customer{
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.customerLeft{
+    width: 50%;
+    align-content: center;
+}
+.customerLeft picture img{
+    width: 250px;
+    padding-left: 100px;
+}
+.customerRight{
+    width: 50%;
+    
+}
+.customerRight p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #4D4D4D;
+    padding-bottom: 20px;
+    line-height: 15px; 
+}
+.customerRight h4{
+    font-size: 18px;
+    font-weight: 600;
+    color: #4CAF4F;
+    padding-bottom: 15px;
+}
+.customerRight h5 {
+    font-size: 15px;
+    font-weight: 300;
+    color: #4D4D4D;
+    text-transform: capitalize;
+    padding-bottom: 15px; 
+}
+.customerBottom{
+    gap: 40px;
+    display: flex;
+}
+
+
+/* Customer part end ====== */
+
+
+/* Marketing part start ==== */
+.marketingTop{
+    text-align: center;
+    width: 100%;  
+}
+.marketingTop h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #4D4D4D;
+    text-transform: capitalize;
+    padding-bottom: 20px;
+}
+.marketingTop p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #4D4D4D;
+    text-transform: capitalize;
+    padding: 0 400px ;
+    line-height: 20px;
+}
+
+
+
+.marketingBottom{
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+    gap: 100px;
+}
+.marketingCard{
+    width: 200px;
+    text-align: center;
+    position: relative;
+    
+
+}
+.marketngCardImg picture img{
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+.marketingCardText{
+    width: 150px;
+    background: #F5F7FA;
+    margin: 0 auto;
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 1.34px 0.67px 1.34px 0.64px rgba(64, 84, 104, 0.2);
+}
+.marketingCardText p{
+    font-size: 14px;
+    line-height: 15px;
+    color: #4D4D4D;
+    font-weight: 400;
+}
+.marketingCardText a{
+    text-transform: capitalize;
+    font-size: 14px;
+    font-weight: 400;
+    color: #4CAF4F;
+    transition: all linear .4s;
+}
+.marketingCardText a:hover{
+    color: #4D4D4D;
+}
+/* Marketing part end ==== */
